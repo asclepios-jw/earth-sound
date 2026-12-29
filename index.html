@@ -16,11 +16,13 @@
     <p id="clock" role="status"></p>
     <div id="more"><button type="button" id="chain" aria-pressed="false">가까운 곳부터 차례로</button><div role="group" aria-label="빠르기"><button type="button" data-v="0.5">절반</button><button type="button" data-v="1" aria-pressed="true">보통</button><button type="button" data-v="2">두 배</button></div><button type="button" id="ruler" aria-pressed="false">거리 직접 재기</button></div>
     <canvas id="spec" role="img" aria-label="소리 무늬. 가로는 시간, 세로는 떨림의 빠르기"></canvas>
-    <canvas id="wave" role="img" aria-label="땅의 흔들림"></canvas>
+    <canvas id="wave" tabindex="0" role="img" aria-label="땅의 흔들림. 화살표로 자리를 옮기고 엔터를 누르면 그때부터 듣거나, 거리를 잴 때에는 그 자리를 고릅니다"></canvas>
     <p id="real"></p>
     <p class="hint">위는 떨림의 빠르기마다의 세기, 아래는 땅이 위아래로 흔들린 모양입니다. 누르면 그때부터 들립니다.</p>
   </section>
 </main>
+<section id="line"><h2 id="lineh"></h2><canvas id="sec" role="img" aria-labelledby="lineh"></canvas><p>아래로 갈수록 먼 관측소이고, 가로는 시작한 뒤 지난 시간입니다. 흰 선은 P파, 하늘색 선은 S파가 닿는 때를 이은 것입니다. 흔들림의 높이는 관측소마다 따로 맞췄습니다.</p></section>
+<section id="quiz"><h2>소리만 듣고 맞혀 보기</h2><p id="ask" role="status"></p><div id="qb"><button type="button" data-h="0">소리 1 듣기</button><button type="button" data-h="1">소리 2 듣기</button></div><div id="qa"></div></section>
 <footer>
   <h2>무엇을 듣고 있나요</h2>
   <p>지진이 나면 두 가지 떨림이 땅속을 달립니다. 먼저 닿는 것이 P파, 뒤따라 더 크게 흔드는 것이 S파입니다. 대부분 사람이 듣기에는 너무 느린 떨림이라, 기록을 50~150배 빠르게 돌렸습니다. 가까운 관측소에서는 두 파가 거의 이어 오고, 멀수록 사이가 벌어집니다.</p>
