@@ -1,0 +1,15 @@
+@font-face{font-family:Body;src:url(fonts/Body-Regular.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:Body;src:url(fonts/Body-Medium.woff2);font-weight:500;font-display:swap}
+@font-face{font-family:Body;src:url(fonts/Body-Bold.woff2);font-weight:700;font-display:swap}
+:root{color-scheme:dark;--sea:#0e4a57;--deep:#0a3844;--ink:#eff7f5;--soft:#b9d5d6;--hot:#ffb42e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--sea);color:var(--ink);font:400 17px/1.7 Body,system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+header,main,footer{padding-inline:max(16px,calc((100vw - 1180px)/2))}header{padding-block:clamp(18px,2.6vw,30px) 14px}
+h1{font:500 17px/1.3 Body,system-ui,sans-serif;margin:0 0 6px;color:var(--soft)}#say{font:700 clamp(24px,3.5vw,40px)/1.26 Body,system-ui,sans-serif;margin:0 0 16px;max-width:25em;min-height:2.52em;text-wrap:balance}
+button{font:500 16px/1.4 Body,system-ui,sans-serif;color:var(--ink);background:#145c6b;border:1px solid #4d8a95;border-radius:4px;min-height:44px;padding:8px 13px;cursor:pointer}button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#0a3844}:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+#quakes,#sites{display:flex;flex-wrap:wrap;gap:8px}#quakes small,#sites small{font-size:14px;margin-left:6px;opacity:.9}
+main{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:18px 40px;align-items:center;padding-bottom:28px}#earth{display:block;width:100%;height:auto;max-height:78vh}
+#play{display:block;width:100%;margin:14px 0 6px;min-height:58px;font-size:20px;font-weight:700;background:var(--hot);border-color:var(--hot);color:#2b1a00}#clock{margin:0 0 8px;min-height:1.7em;font-variant-numeric:tabular-nums}
+#spec,#wave{display:block;width:100%;cursor:pointer;background:var(--deep)}#spec{height:150px}#wave{height:110px;margin-top:4px}.hint{font-size:14px;line-height:1.55;color:var(--soft);margin:8px 0 0}
+footer{background:var(--deep);padding-block:30px 48px}h2{font:700 23px/1.35 Body,system-ui,sans-serif;margin:0 0 8px}footer p,footer li{max-width:44em}footer ul{padding-left:1.2em}a{color:#ffd98a}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}#earth{max-height:58vh}}
